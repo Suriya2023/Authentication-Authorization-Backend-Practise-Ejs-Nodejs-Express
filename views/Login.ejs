@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="/Stylesheet/style.css">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <title>My Document</title>
+</head>
+
+<body>
+    <div class="main w-full p-3 h-full bg-zinc-900">
+        <div class="border h-full w-full items-center flex justify-center">
+            <div class="p-5  w-1/4 h-auto  rounded-lg text-white border">
+                <div class="text-center text-white ">
+                    <h1 class="text-2xl tracking-tighter">User Login Page</h1>
+                </div>
+                <form action="/Logduser" method="post" class="form w-full h-full">
+                    
+                    <h1>Email</h1>
+                    <input type="email" name="email" placeholder="Please Enter Your email"
+                        class="p-4 my-2 rounded-lg w-full bg-zinc-500">
+                    <h1>Password</h1>
+                    <input type="password" name="password" placeholder="Please Enter Your email"
+                        class="p-4 my-2 rounded-lg w-full bg-zinc-500">
+                 
+                    <div class="w-full flex justify-end">
+                        <a href="/" class="text-blue-500 underline tracking-tighter">
+                            Create a New Account!
+                        </a>
+                    </div>
+
+
+                    <input type="submit"
+                        class="px-5 rounded-lg tracking-tighter my-2 bg-green-500 py-3 mx-auto block cursor-pointer  items-center  rounded-lg"
+                        value="Log In">
+                </form>
+            </div>
+        </div>
+    </div>
+
+
+
+
+
+
+
+
+
+    <!-- <script src="/javascript/script.js"></script> -->
+</body>
+
+</html>
